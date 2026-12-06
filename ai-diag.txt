@@ -1,0 +1,9 @@
+AI-assited diagnostics
+Reads PID data to help diagnose 
+Maybe points the tech to a flowchart
+Searches web for information including forums
+Voice calls to AI
+Meta glasses intgration
+Internet access
+
+Can we use GPL-3 licensed software with a propriatary addon?
